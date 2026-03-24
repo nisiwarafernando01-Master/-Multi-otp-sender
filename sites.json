@@ -1,0 +1,26 @@
+{
+  "instagram": {
+    "name": "Instagram",
+    "url": "https://www.instagram.com/accounts/password/reset/",
+    "phone_input_selector": "input[name='emailOrPhone']",
+    "submit_button_selector": "button[type='submit']"
+  },
+  "facebook": {
+    "name": "Facebook",
+    "url": "https://www.facebook.com/login/identify",
+    "phone_input_selector": "#identify_email",
+    "submit_button_selector": "#loginbutton"
+  },
+  "dominos": {
+    "name": "Dominos Sri Lanka",
+    "url": "https://www.dominos.lk/en/checkout",
+    "phone_input_selector": "#checkout-login-phone",
+    "submit_button_selector": "#checkout-login-otp-button"
+  },
+  "pizzahut": {
+    "name": "Pizza Hut Sri Lanka",
+    "url": "https://www.pizzahut.lk/user/login",
+    "phone_input_selector": "input[placeholder*='phone']",
+    "submit_button_selector": "button.send-otp-btn"
+  }
+}
